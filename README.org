@@ -46,7 +46,9 @@ If /à la carte/ style setup of Casual modules is desired, then confer with the 
 If you enjoy using Casual Suite, please consider buying me a coffee to help support its development and maintenance.
 
 [[https://www.buymeacoffee.com/kickingvegas][file:docs/images/default-yellow.png]]
-  
+
+Please star and share this project to others as well. Thank you!
+
 * Acknowledgments
 
 A heartfelt thanks to all the contributors to the GNU Emacs ecosystem from which Casual Suite builds from. This work would not be possible without your efforts.
